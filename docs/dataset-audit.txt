@@ -1,0 +1,15 @@
+=== CRACK-SEG DATASET AUDIT ===
+Source: Ultralytics crack-seg (https://docs.ultralytics.com/datasets/segment/crack-seg/)
+Root: /kaggle/working/datasets/crack-seg
+- train: 3717 images |  4893 crack polygons |   0 empty/bg images
+- val  :  200 images |   249 crack polygons |   1 empty/bg images
+- test :  112 images |   148 crack polygons |   0 empty/bg images
+Image resolutions (W x H) sample: [(416, 416)]
+
+=== CROSS-SPLIT DUPLICATE / LEAKAGE CHECK ===
+Exact MD5 overlap (train vs test): 0
+Exact MD5 overlap (train vs val):  0
+Exact MD5 overlap (val   vs test): 0
+Near aHash overlap (train vs test): 0
+Near aHash overlap (train vs val):  0
+-> Không phát hiện ảnh trùng MD5 giữa train và val/test.

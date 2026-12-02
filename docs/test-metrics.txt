@@ -1,0 +1,20 @@
+=== FINAL HONEST TEST EVALUATION (CRACK-SEG) ===
+Selected model:      exp1_yolo11n_seg (yolo11n-seg.pt)
+Weights file:        models/final.pt (6.04 MB)
+Locked threshold:    conf = 0.10 (from models/conf.txt, chosen on val)
+Image size:          640
+Test images count:   112
+
+--- Official Ultralytics Test Metrics ---
+Kết quả test: Mask mAP50 = 0.6191, Mask mAP50-95 = 0.2127, Box mAP50 = 0.7412
+Ultralytics Mask Precision = 0.7649, Mask Recall = 0.5946
+
+--- App-Level Segmentation Metrics at conf = 0.10 ---
+Global Mask IoU:         0.5881
+Mean Image Mask IoU:     0.5970
+Pixel Precision:         0.6794
+Pixel Recall:            0.8141
+Pixel F1:                0.7407
+Pixel F2:                0.7831
+Crack Area Ratio MAE:    0.7985 percentage points
+Image-level Detection:   Recall = 0.9911, Precision = 1.0000 (TP=111, FP=0, FN=1, TN=0)

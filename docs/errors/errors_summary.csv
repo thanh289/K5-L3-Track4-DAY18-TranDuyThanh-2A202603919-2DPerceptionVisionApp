@@ -1,0 +1,7 @@
+image,path,gt_area_pct,pred_area_pct,area_abs_err_pct,pixel_iou,pixel_precision,pixel_recall,n_pred_instances,has_gt,has_pred,error_file,error_type
+1839.rf.3495cbba8ee9a583ed0dff8d0e5fc0f7.jpg,/kaggle/working/datasets/crack-seg/images/test/1839.rf.3495cbba8ee9a583ed0dff8d0e5fc0f7.jpg,1.0985,0.0,1.0985,0.0,1.0,0.0,0,True,False,docs/errors/error_01_FN_Missed.png,FN_Missed
+1921.rf.e704f0b0e352f4ac12f23e71ffa6d9ad.jpg,/kaggle/working/datasets/crack-seg/images/test/1921.rf.e704f0b0e352f4ac12f23e71ffa6d9ad.jpg,0.8367,1.1072,0.2704,0.0806,0.131,0.1733,1,True,True,docs/errors/error_02_FN_Missed.png,FN_Missed
+3306.rf.b72adcdf677fa01eeccf1247826ff0d8.jpg,/kaggle/working/datasets/crack-seg/images/test/3306.rf.b72adcdf677fa01eeccf1247826ff0d8.jpg,0.7945,3.9213,3.1267,0.1886,0.1908,0.9418,6,True,True,docs/errors/error_03_FP_OverPred.png,FP_OverPred
+2240.rf.66f2163089851cb1d7874b913e592b94.jpg,/kaggle/working/datasets/crack-seg/images/test/2240.rf.66f2163089851cb1d7874b913e592b94.jpg,0.3554,1.7243,1.3689,0.2013,0.2021,0.9805,1,True,True,docs/errors/error_04_FP_OverPred.png,FP_OverPred
+1794.rf.7a03ca09d05e9e2941f768bc8570cb54.jpg,/kaggle/working/datasets/crack-seg/images/test/1794.rf.7a03ca09d05e9e2941f768bc8570cb54.jpg,2.5922,8.7555,6.1633,0.2261,0.239,0.8074,3,True,True,docs/errors/error_05_Low_IoU.png,Low_IoU
+3150.rf.1ca4ed4a1274c78e2030b61aa874e8ed.jpg,/kaggle/working/datasets/crack-seg/images/test/3150.rf.1ca4ed4a1274c78e2030b61aa874e8ed.jpg,1.3516,5.7548,4.4032,0.2345,0.2346,0.9987,5,True,True,docs/errors/error_06_Low_IoU.png,Low_IoU
